@@ -1,0 +1,15 @@
+pip install -r requirements.txt
+
+Iniciar novo treino:
+python pokedex_cnn.py --mode train --data_dir dataset --epochs 50
+
+Continuar treino:
+python pokedex_cnn.py --mode train --data_dir dataset --epochs 50 --resume
+
+Adivinhar imagem:
+python pokedex_cnn.py --mode predict --image caminho/da/imagem.jpg
+
+python app.py
+
+http://127.0.0.1:5000
+

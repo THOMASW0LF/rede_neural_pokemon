@@ -1,0 +1,8 @@
+tensorflow
+numpy
+pillow
+scikit-learn
+matplotlib
+seaborn
+flask
+flask-cors
